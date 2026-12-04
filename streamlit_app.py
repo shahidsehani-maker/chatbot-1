@@ -21,7 +21,7 @@ st.write("Your AI Mathematics Learning Assistant")
 # GEMINI CONFIGURATION
 # -------------------------------
 
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash-lite"
 
 try:
     API_KEY = st.secrets["GEMINI_API_KEY"]
